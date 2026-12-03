@@ -10,6 +10,138 @@
   --texto-suave: #647067;
 }
 
+/* Tema padrão */
+:root {
+  --verde-escuro: #203f35;
+  --verde: #3f6655;
+  --creme: #f7f3e9;
+  --branco: #ffffff;
+  --dourado: #c6a15b;
+  --texto: #28342e;
+  --texto-suave: #647067;
+}
+
+/* Página inicial: preto e cinza */
+body[data-tema="index"] {
+  --verde-escuro: #171717;
+  --verde: #333333;
+  --creme: #eeeeee;
+  --branco: #ffffff;
+  --dourado: #a6a6a6;
+  --texto: #222222;
+  --texto-suave: #606060;
+}
+
+/* Amor: rosa neon */
+body[data-tema="amor"] {
+  --verde-escuro: #240019;
+  --verde: #4a0035;
+  --creme: #fff0fa;
+  --branco: #ffffff;
+  --dourado: #ff2bd6;
+  --texto: #2b0020;
+  --texto-suave: #71345f;
+}
+
+/* Arrependimento: roxo neon e lilás */
+body[data-tema="arrependimento"] {
+  --verde-escuro: #21003d;
+  --verde: #4b0875;
+  --creme: #f7edff;
+  --branco: #ffffff;
+  --dourado: #c000ff;
+  --texto: #290b3d;
+  --texto-suave: #704b85;
+}
+
+/* Caridade: verde neon e militar */
+body[data-tema="caridade"] {
+  --verde-escuro: #26351b;
+  --verde: #4a5d2e;
+  --creme: #f2f5e9;
+  --branco: #ffffff;
+  --dourado: #a6ff00;
+  --texto: #26351b;
+  --texto-suave: #5d684c;
+}
+
+/* Fé: dourado */
+body[data-tema="fe"] {
+  --verde-escuro: #3b2a0b;
+  --verde: #6d501b;
+  --creme: #fff8e5;
+  --branco: #ffffff;
+  --dourado: #d6a72c;
+  --texto: #3b2a0b;
+  --texto-suave: #79653b;
+}
+
+/* Humildade: amarelo neon */
+body[data-tema="humildade"] {
+  --verde-escuro: #3b3300;
+  --verde: #665900;
+  --creme: #fffde5;
+  --branco: #ffffff;
+  --dourado: #eaff00;
+  --texto: #302900;
+  --texto-suave: #756c30;
+}
+
+/* Misericórdia: marrom */
+body[data-tema="misericordia"] {
+  --verde-escuro: #3b2418;
+  --verde: #65432e;
+  --creme: #f7eee7;
+  --branco: #ffffff;
+  --dourado: #bd8b5b;
+  --texto: #3b2418;
+  --texto-suave: #795f4e;
+}
+
+/* Obediência: azul-claro e azul neon */
+body[data-tema="obediencia"] {
+  --verde-escuro: #002c4a;
+  --verde: #075b91;
+  --creme: #eaf8ff;
+  --branco: #ffffff;
+  --dourado: #00cfff;
+  --texto: #00304d;
+  --texto-suave: #426d82;
+}
+
+/* Oração: vermelho */
+body[data-tema="oracao"] {
+  --verde-escuro: #4a1015;
+  --verde: #84232b;
+  --creme: #fff0f0;
+  --branco: #ffffff;
+  --dourado: #d94b54;
+  --texto: #451015;
+  --texto-suave: #8a5559;
+}
+
+/* Perdão: rosa e salmão */
+body[data-tema="perdao"] {
+  --verde-escuro: #542b35;
+  --verde: #a34f62;
+  --creme: #fff1ef;
+  --branco: #ffffff;
+  --dourado: #ff8f87;
+  --texto: #4a2630;
+  --texto-suave: #875b63;
+}
+
+/* Perseverança: azul-escuro e azul neon */
+body[data-tema="perseveranca"] {
+  --verde-escuro: #071a45;
+  --verde: #123a78;
+  --creme: #edf4ff;
+  --branco: #ffffff;
+  --dourado: #00aaff;
+  --texto: #071a45;
+  --texto-suave: #4a6288;
+}
+
 * {
   box-sizing: border-box;
 }
