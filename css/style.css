@@ -1,351 +1,414 @@
 /* Configurações gerais */
 
+/* Define variáveis de cores que podem ser usadas em todo o CSS. */
 :root {
-  --verde-escuro: #203f35;
-  --verde: #3f6655;
-  --creme: #f7f3e9;
-  --branco: #ffffff;
-  --dourado: #c6a15b;
-  --texto: #28342e;
-  --texto-suave: #647067;
+  --verde-escuro: #203f35; /* Verde principal. */
+  --verde: #3f6655; /* Verde secundário. */
+  --creme: #f7f3e9; /* Fundo principal. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #c6a15b; /* Cor de destaque. */
+  --texto: #28342e; /* Cor principal dos textos. */
+  --texto-suave: #647067; /* Cor dos textos secundários. */
 }
 
 /* Tema padrão */
+
+/* Define as cores padrão do projeto. */
 :root {
-  --verde-escuro: #203f35;
-  --verde: #3f6655;
-  --creme: #f7f3e9;
-  --branco: #ffffff;
-  --dourado: #c6a15b;
-  --texto: #28342e;
-  --texto-suave: #647067;
+  --verde-escuro: #203f35; /* Verde principal. */
+  --verde: #3f6655; /* Verde secundário. */
+  --creme: #f7f3e9; /* Fundo principal. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #c6a15b; /* Cor de destaque. */
+  --texto: #28342e; /* Cor principal dos textos. */
+  --texto-suave: #647067; /* Cor dos textos secundários. */
 }
 
 /* Página inicial: preto e cinza */
+
+/* Aplica cores específicas à página inicial. */
 body[data-tema="index"] {
-  --verde-escuro: #171717;
-  --verde: #333333;
-  --creme: #eeeeee;
-  --branco: #ffffff;
-  --dourado: #a6a6a6;
-  --texto: #222222;
-  --texto-suave: #606060;
+  --verde-escuro: #171717; /* Preto para cabeçalhos e fundos. */
+  --verde: #333333; /* Cinza-escuro. */
+  --creme: #eeeeee; /* Cinza-claro para o fundo. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #a6a6a6; /* Cinza para destaques. */
+  --texto: #222222; /* Texto quase preto. */
+  --texto-suave: #606060; /* Texto cinza. */
 }
 
 /* Amor: rosa neon */
+
+/* Aplica cores específicas à página do amor. */
 body[data-tema="amor"] {
-  --verde-escuro: #240019;
-  --verde: #4a0035;
-  --creme: #fff0fa;
-  --branco: #ffffff;
-  --dourado: #ff2bd6;
-  --texto: #2b0020;
-  --texto-suave: #71345f;
+  --verde-escuro: #240019; /* Rosa muito escuro. */
+  --verde: #4a0035; /* Rosa escuro. */
+  --creme: #fff0fa; /* Rosa muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #ff2bd6; /* Rosa neon. */
+  --texto: #2b0020; /* Texto rosa-escuro. */
+  --texto-suave: #71345f; /* Texto rosa suave. */
 }
 
 /* Arrependimento: roxo neon e lilás */
+
+/* Aplica cores específicas à página do arrependimento. */
 body[data-tema="arrependimento"] {
-  --verde-escuro: #21003d;
-  --verde: #4b0875;
-  --creme: #f7edff;
-  --branco: #ffffff;
-  --dourado: #c000ff;
-  --texto: #290b3d;
-  --texto-suave: #704b85;
+  --verde-escuro: #21003d; /* Roxo muito escuro. */
+  --verde: #4b0875; /* Roxo escuro. */
+  --creme: #f7edff; /* Lilás-claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #c000ff; /* Roxo neon. */
+  --texto: #290b3d; /* Texto roxo-escuro. */
+  --texto-suave: #704b85; /* Texto lilás-escuro. */
 }
 
 /* Caridade: verde neon e militar */
+
+/* Aplica cores específicas à página da caridade. */
 body[data-tema="caridade"] {
-  --verde-escuro: #26351b;
-  --verde: #4a5d2e;
-  --creme: #f2f5e9;
-  --branco: #ffffff;
-  --dourado: #a6ff00;
-  --texto: #26351b;
-  --texto-suave: #5d684c;
+  --verde-escuro: #26351b; /* Verde militar escuro. */
+  --verde: #4a5d2e; /* Verde militar. */
+  --creme: #f2f5e9; /* Verde muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #a6ff00; /* Verde neon. */
+  --texto: #26351b; /* Texto verde-escuro. */
+  --texto-suave: #5d684c; /* Texto verde suave. */
 }
 
 /* Fé: dourado */
+
+/* Aplica cores específicas à página da fé. */
 body[data-tema="fe"] {
-  --verde-escuro: #3b2a0b;
-  --verde: #6d501b;
-  --creme: #fff8e5;
-  --branco: #ffffff;
-  --dourado: #d6a72c;
-  --texto: #3b2a0b;
-  --texto-suave: #79653b;
+  --verde-escuro: #3b2a0b; /* Marrom-dourado escuro. */
+  --verde: #6d501b; /* Dourado escuro. */
+  --creme: #fff8e5; /* Creme-claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #d6a72c; /* Dourado principal. */
+  --texto: #3b2a0b; /* Texto marrom-escuro. */
+  --texto-suave: #79653b; /* Texto dourado suave. */
 }
 
 /* Humildade: amarelo neon */
+
+/* Aplica cores específicas à página da humildade. */
 body[data-tema="humildade"] {
-  --verde-escuro: #3b3300;
-  --verde: #665900;
-  --creme: #fffde5;
-  --branco: #ffffff;
-  --dourado: #eaff00;
-  --texto: #302900;
-  --texto-suave: #756c30;
+  --verde-escuro: #3b3300; /* Amarelo-escuro. */
+  --verde: #665900; /* Amarelo queimado. */
+  --creme: #fffde5; /* Amarelo muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #eaff00; /* Amarelo neon. */
+  --texto: #302900; /* Texto amarelo-escuro. */
+  --texto-suave: #756c30; /* Texto amarelo suave. */
 }
 
 /* Misericórdia: marrom */
+
+/* Aplica cores específicas à página da misericórdia. */
 body[data-tema="misericordia"] {
-  --verde-escuro: #3b2418;
-  --verde: #65432e;
-  --creme: #f7eee7;
-  --branco: #ffffff;
-  --dourado: #bd8b5b;
-  --texto: #3b2418;
-  --texto-suave: #795f4e;
+  --verde-escuro: #3b2418; /* Marrom-escuro. */
+  --verde: #65432e; /* Marrom médio. */
+  --creme: #f7eee7; /* Bege-claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #bd8b5b; /* Marrom-dourado. */
+  --texto: #3b2418; /* Texto marrom-escuro. */
+  --texto-suave: #795f4e; /* Texto marrom suave. */
 }
 
 /* Obediência: azul-claro e azul neon */
+
+/* Aplica cores específicas à página da obediência. */
 body[data-tema="obediencia"] {
-  --verde-escuro: #002c4a;
-  --verde: #075b91;
-  --creme: #eaf8ff;
-  --branco: #ffffff;
-  --dourado: #00cfff;
-  --texto: #00304d;
-  --texto-suave: #426d82;
+  --verde-escuro: #002c4a; /* Azul-escuro. */
+  --verde: #075b91; /* Azul médio. */
+  --creme: #eaf8ff; /* Azul muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #00cfff; /* Azul neon. */
+  --texto: #00304d; /* Texto azul-escuro. */
+  --texto-suave: #426d82; /* Texto azul suave. */
 }
 
 /* Oração: vermelho */
+
+/* Aplica cores específicas à página da oração. */
 body[data-tema="oracao"] {
-  --verde-escuro: #4a1015;
-  --verde: #84232b;
-  --creme: #fff0f0;
-  --branco: #ffffff;
-  --dourado: #d94b54;
-  --texto: #451015;
-  --texto-suave: #8a5559;
+  --verde-escuro: #4a1015; /* Vermelho-escuro. */
+  --verde: #84232b; /* Vermelho médio. */
+  --creme: #fff0f0; /* Vermelho muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #d94b54; /* Vermelho de destaque. */
+  --texto: #451015; /* Texto vermelho-escuro. */
+  --texto-suave: #8a5559; /* Texto vermelho suave. */
 }
 
 /* Perdão: rosa e salmão */
+
+/* Aplica cores específicas à página do perdão. */
 body[data-tema="perdao"] {
-  --verde-escuro: #542b35;
-  --verde: #a34f62;
-  --creme: #fff1ef;
-  --branco: #ffffff;
-  --dourado: #ff8f87;
-  --texto: #4a2630;
-  --texto-suave: #875b63;
+  --verde-escuro: #542b35; /* Rosa-marrom escuro. */
+  --verde: #a34f62; /* Rosa médio. */
+  --creme: #fff1ef; /* Rosa muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #ff8f87; /* Salmão. */
+  --texto: #4a2630; /* Texto rosa-escuro. */
+  --texto-suave: #875b63; /* Texto rosa suave. */
 }
 
 /* Perseverança: azul-escuro e azul neon */
+
+/* Aplica cores específicas à página da perseverança. */
 body[data-tema="perseveranca"] {
-  --verde-escuro: #071a45;
-  --verde: #123a78;
-  --creme: #edf4ff;
-  --branco: #ffffff;
-  --dourado: #00aaff;
-  --texto: #071a45;
-  --texto-suave: #4a6288;
+  --verde-escuro: #071a45; /* Azul muito escuro. */
+  --verde: #123a78; /* Azul médio. */
+  --creme: #edf4ff; /* Azul muito claro. */
+  --branco: #ffffff; /* Branco. */
+  --dourado: #00aaff; /* Azul neon. */
+  --texto: #071a45; /* Texto azul-escuro. */
+  --texto-suave: #4a6288; /* Texto azul suave. */
 }
 
+/* Seleciona todos os elementos da página. */
 * {
-  box-sizing: border-box;
+  box-sizing: border-box; /* Inclui bordas e preenchimento no tamanho. */
 }
 
+/* Configura o elemento HTML. */
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth; /* Suaviza a rolagem entre seções. */
 }
 
+/* Configura o corpo da página. */
 body {
-  margin: 0;
-  background-color: var(--creme);
-  color: var(--texto);
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
+  margin: 0; /* Remove a margem padrão. */
+  background-color: var(--creme); /* Usa a cor de fundo do tema. */
+  color: var(--texto); /* Usa a cor de texto do tema. */
+  font-family: Arial, Helvetica, sans-serif; /* Define a fonte. */
+  line-height: 1.6; /* Define o espaçamento entre linhas. */
 }
 
+/* Configura todos os links. */
 a {
-  color: inherit;
-  text-decoration: none;
+  color: inherit; /* Herda a cor do elemento pai. */
+  text-decoration: none; /* Remove o sublinhado. */
 }
 
 /* Cabeçalho */
 
+/* Configura o cabeçalho do site. */
 .site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  padding: 20px 8%;
-  background-color: var(--verde-escuro);
-  color: var(--branco);
+  display: flex; /* Organiza os elementos em linha. */
+  justify-content: space-between; /* Separa logo e navegação. */
+  align-items: center; /* Alinha os elementos verticalmente. */
+  gap: 24px; /* Define o espaço entre os elementos. */
+  padding: 20px 8%; /* Define o espaço interno. */
+  background-color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  color: var(--branco); /* Define os textos como brancos. */
 }
 
+/* Configura o logotipo. */
 .logo {
-  font-size: 1.2rem;
-  font-weight: bold;
-  letter-spacing: 1px;
+  font-size: 1.2rem; /* Define o tamanho da fonte. */
+  font-weight: bold; /* Deixa o texto em negrito. */
+  letter-spacing: 1px; /* Aumenta o espaço entre letras. */
 }
 
+/* Configura a navegação do cabeçalho. */
 .site-header nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
+  display: flex; /* Organiza os links em linha. */
+  flex-wrap: wrap; /* Permite que os links quebrem de linha. */
+  gap: 24px; /* Define o espaço entre os links. */
 }
 
+/* Aplica estilo aos links ao passar o mouse. */
 .site-header nav a:hover {
-  color: var(--dourado);
+  color: var(--dourado); /* Usa a cor de destaque do tema. */
 }
 
 /* Apresentação inicial */
 
+/* Configura a seção de destaque. */
 .hero {
-  padding: 100px 8%;
-  background-color: var(--verde-escuro);
-  color: var(--branco);
-  text-align: center;
+  padding: 100px 8%; /* Define o espaço interno. */
+  background-color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  color: var(--branco); /* Define os textos como brancos. */
+  text-align: center; /* Centraliza os textos. */
 }
 
+/* Configura o título principal da apresentação. */
 .hero h1 {
-  max-width: 800px;
-  margin: 12px auto;
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  line-height: 1.15;
+  max-width: 800px; /* Limita a largura do título. */
+  margin: 12px auto; /* Centraliza e define margens. */
+  font-size: clamp(2rem, 5vw, 3.5rem); /* Adapta a fonte à tela. */
+  line-height: 1.15; /* Aproxima as linhas do título. */
 }
 
+/* Seleciona os parágrafos diretos da apresentação,
+   exceto os que possuem a classe eyebrow. */
 .hero > p:not(.eyebrow) {
-  max-width: 650px;
-  margin: 20px auto 32px;
-  color: #e3e9e3;
+  max-width: 650px; /* Limita a largura do texto. */
+  margin: 20px auto 32px; /* Define margens e centraliza. */
+  color: #e3e9e3; /* Define um branco acinzentado. */
 }
 
+/* Configura textos de destaque com a classe eyebrow. */
 .eyebrow {
-  color: var(--dourado);
-  font-size: 0.85rem;
-  font-weight: bold;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  color: var(--dourado); /* Usa a cor de destaque do tema. */
+  font-size: 0.85rem; /* Reduz o tamanho da fonte. */
+  font-weight: bold; /* Deixa o texto em negrito. */
+  letter-spacing: 2px; /* Aumenta o espaço entre letras. */
+  text-transform: uppercase; /* Transforma o texto em maiúsculas. */
 }
 
+/* Configura o botão principal. */
 .button {
-  display: inline-block;
-  padding: 12px 24px;
-  border: 2px solid var(--dourado);
-  border-radius: 6px;
-  background-color: var(--dourado);
-  color: var(--verde-escuro);
-  font-weight: bold;
+  display: inline-block; /* Permite aplicar espaçamentos. */
+  padding: 12px 24px; /* Define o espaço interno. */
+  border: 2px solid var(--dourado); /* Cria uma borda de destaque. */
+  border-radius: 6px; /* Arredonda os cantos. */
+  background-color: var(--dourado); /* Usa a cor de destaque. */
+  color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  font-weight: bold; /* Deixa o texto em negrito. */
 }
 
+/* Aplica estilo ao botão ao passar o mouse. */
 .button:hover {
-  background-color: transparent;
-  color: var(--branco);
+  background-color: transparent; /* Deixa o fundo transparente. */
+  color: var(--branco); /* Muda o texto para branco. */
 }
 
 /* Cartões das virtudes */
 
+/* Configura a seção que contém os cartões. */
 .virtues-section {
-  padding: 80px 8%;
+  padding: 80px 8%; /* Define o espaço interno. */
 }
 
+/* Configura o cabeçalho da seção de virtudes. */
 .section-heading {
-  margin-bottom: 36px;
-  text-align: center;
+  margin-bottom: 36px; /* Cria espaço abaixo do cabeçalho. */
+  text-align: center; /* Centraliza os textos. */
 }
 
+/* Seleciona os títulos das seções. */
 .section-heading h2,
 .about-section h2 {
-  margin: 8px 0;
-  color: var(--verde-escuro);
-  font-size: 2rem;
+  margin: 8px 0; /* Define margens verticais. */
+  color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  font-size: 2rem; /* Define o tamanho da fonte. */
 }
 
+/* Seleciona o último parágrafo do cabeçalho da seção. */
 .section-heading > p:last-child {
-  color: var(--texto-suave);
+  color: var(--texto-suave); /* Usa a cor de texto secundária. */
 }
 
+/* Configura a grade de cartões. */
 .virtues-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 1100px;
-  margin: 0 auto;
+  display: grid; /* Ativa o layout de grade. */
+  grid-template-columns: repeat(2, minmax(0, 1fr)); /* Cria duas colunas iguais. */
+  gap: 20px; /* Define o espaço entre cartões. */
+  max-width: 1100px; /* Limita a largura da grade. */
+  margin: 0 auto; /* Centraliza a grade. */
 }
 
+/* Configura cada cartão de virtude. */
 .virtue-card {
-  display: block;
-  padding: 24px;
-  border: 1px solid #e2dfd4;
-  border-radius: 10px;
-  background-color: var(--branco);
-  transition: transform 0.2s, border-color 0.2s;
+  display: block; /* Faz o link ocupar a área disponível. */
+  padding: 24px; /* Define o espaço interno. */
+  border: 1px solid #e2dfd4; /* Cria uma borda discreta. */
+  border-radius: 10px; /* Arredonda os cantos. */
+  background-color: var(--branco); /* Define o fundo branco. */
+  transition: transform 0.2s, border-color 0.2s; /* Suaviza as mudanças visuais. */
 }
 
+/* Aplica efeitos ao cartão ao passar o mouse. */
 .virtue-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--dourado);
+  transform: translateY(-4px); /* Move o cartão para cima. */
+  border-color: var(--dourado); /* Usa a cor de destaque na borda. */
 }
 
+/* Configura elementos span dentro dos cartões. */
 .virtue-card span {
-  color: var(--dourado);
-  font-size: 0.9rem;
-  font-weight: bold;
+  color: var(--dourado); /* Usa a cor de destaque. */
+  font-size: 0.9rem; /* Define o tamanho da fonte. */
+  font-weight: bold; /* Deixa o texto em negrito. */
 }
 
+/* Configura os títulos dos cartões. */
 .virtue-card h3 {
-  margin: 8px 0;
-  color: var(--verde-escuro);
-  font-size: 1.35rem;
+  margin: 8px 0; /* Define margens verticais. */
+  color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  font-size: 1.35rem; /* Define o tamanho da fonte. */
 }
 
+/* Configura os parágrafos dos cartões. */
 .virtue-card p {
-  margin: 0;
-  color: var(--texto-suave);
+  margin: 0; /* Remove as margens padrão. */
+  color: var(--texto-suave); /* Usa a cor de texto secundária. */
 }
 
 /* Seção sobre */
 
+/* Configura a seção sobre o projeto. */
 .about-section {
-  padding: 60px 8%;
-  background-color: #eae6d9;
-  text-align: center;
+  padding: 60px 8%; /* Define o espaço interno. */
+  background-color: #eae6d9; /* Define o fundo bege. */
+  text-align: center; /* Centraliza os textos. */
 }
 
+/* Configura os parágrafos da seção sobre. */
 .about-section p {
-  max-width: 650px;
-  margin: 16px auto 0;
-  color: var(--texto-suave);
+  max-width: 650px; /* Limita a largura do texto. */
+  margin: 16px auto 0; /* Centraliza e define margens. */
+  color: var(--texto-suave); /* Usa a cor de texto secundária. */
 }
 
 /* Rodapé */
 
+/* Configura o rodapé do site. */
 .site-footer {
-  padding: 32px 8%;
-  background-color: var(--verde-escuro);
-  color: var(--branco);
-  text-align: center;
+  padding: 32px 8%; /* Define o espaço interno. */
+  background-color: var(--verde-escuro); /* Usa a cor escura do tema. */
+  color: var(--branco); /* Define os textos como brancos. */
+  text-align: center; /* Centraliza os textos. */
 }
 
+/* Configura os parágrafos do rodapé. */
 .site-footer p {
-  margin-bottom: 0;
-  color: #e3e9e3;
+  margin-bottom: 0; /* Remove a margem inferior. */
+  color: #e3e9e3; /* Define um branco acinzentado. */
 }
 
 /* Ajustes para telas pequenas */
 
+/* Aplica os estilos abaixo em telas de até 600 pixels. */
 @media (max-width: 600px) {
+
+  /* Ajusta o cabeçalho para telas pequenas. */
   .site-header {
-    flex-direction: column;
-    padding: 20px 5%;
+    flex-direction: column; /* Organiza os elementos em coluna. */
+    padding: 20px 5%; /* Reduz o espaçamento lateral. */
   }
 
+  /* Ajusta a navegação em telas pequenas. */
   .site-header nav {
-    justify-content: center;
+    justify-content: center; /* Centraliza os links. */
   }
 
+  /* Ajusta a apresentação inicial em telas pequenas. */
   .hero {
-    padding: 70px 6%;
+    padding: 70px 6%; /* Reduz o espaço interno. */
   }
 
+  /* Ajusta a seção de virtudes em telas pequenas. */
   .virtues-section {
-    padding: 60px 6%;
+    padding: 60px 6%; /* Reduz o espaço interno. */
   }
 
+  /* Exibe os cartões em uma única coluna. */
   .virtues-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* Cria uma coluna de largura total. */
   }
+
+/* Finaliza os ajustes para telas pequenas. */
 }
