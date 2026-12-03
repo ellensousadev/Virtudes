@@ -1,54 +1,89 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR"> <!-- Define o idioma da página como português do Brasil. -->
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8"> <!-- Permite exibir corretamente acentos e caracteres especiais. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta a página a diferentes tamanhos de tela. -->
+
+  <!-- Descrição que pode aparecer nos resultados dos buscadores. -->
   <meta
     name="description"
     content="Conheça as virtudes cristãs e encontre inspiração para vivê-las no dia a dia."
   >
+
+  <!-- Texto exibido na aba do navegador. -->
   <title>SKY.VIRTUDES | Página inicial</title>
+
+  <!-- Conecta o HTML ao arquivo de estilos CSS. -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body> <!-- Contém todo o conteúdo visível da página. -->
+
+  <!-- Cabeçalho com a identidade do site e a navegação principal. -->
   <header class="site-header">
+
+    <!-- Logo que leva o visitante de volta à página inicial. -->
     <a class="logo" href="index.html">SKY.VIRTUDES</a>
 
+    <!-- Menu de navegação; aria-label ajuda leitores de tela a identificar o menu. -->
     <nav aria-label="Navegação principal">
+      <!-- Leva até a seção de virtudes desta mesma página. -->
       <a href="#virtudes">Virtudes</a>
+
+      <!-- Leva até a seção sobre o projeto. -->
       <a href="#sobre">Sobre</a>
     </nav>
   </header>
 
+  <!-- Conteúdo principal da página. -->
   <main>
+
+    <!-- Seção de destaque, apresentada no início da página. -->
     <section class="hero">
+
+      <!-- Pequena frase de destaque acima do título principal. -->
       <p class="hero-label">Fé • Esperança • Amor</p>
 
+      <!-- Título principal da página; deve haver apenas um h1 por página. -->
       <h1>Um caminho para cultivar as virtudes</h1>
 
+      <!-- Texto que apresenta o objetivo do site. -->
       <p>
         Conheça as virtudes cristãs por meio das Escrituras
         e encontre inspiração para vivê-las todos os dias.
       </p>
 
+      <!-- Link estilizado como botão que leva à seção de virtudes. -->
       <a class="button" href="#virtudes">Conheça as virtudes</a>
     </section>
 
+    <!-- Seção que apresenta as virtudes disponíveis. O id permite navegar até ela. -->
     <section class="virtues-section" id="virtudes">
+
+      <!-- Agrupa o título e a introdução da seção. -->
       <div class="section-heading">
+
+        <!-- Texto de apoio que aparece antes do título. -->
         <p class="section-label">Caminhe conosco</p>
+
+        <!-- Título da seção; h2 representa um nível abaixo do h1. -->
         <h2>Conheça as virtudes</h2>
+
+        <!-- Explica como o visitante pode explorar o conteúdo. -->
         <p>
           Escolha uma virtude para conhecer passagens bíblicas
           organizadas por temas.
         </p>
       </div>
 
+      <!-- Grade que reúne os cartões das virtudes. -->
       <div class="virtues-grid">
+
+        <!-- Cada cartão é um link para a página de uma virtude. -->
         <a class="virtue-card" href="fe.html">
-          <h3>Fé</h3>
-          <p>Confiança em Deus e em suas promessas.</p>
+          <h3>Fé</h3> <!-- Nome da virtude. -->
+          <p>Confiança em Deus e em suas promessas.</p> <!-- Breve descrição. -->
         </a>
 
         <a class="virtue-card" href="amor.html">
@@ -98,9 +133,16 @@
       </div>
     </section>
 
+    <!-- Seção que explica a proposta do SKY.VIRTUDES. -->
     <section class="about-section" id="sobre">
+
+      <!-- Identifica o assunto da seção. -->
       <p class="section-label">Sobre o projeto</p>
+
+      <!-- Título da seção sobre o projeto. -->
       <h2>Uma jornada de fé e aprendizado</h2>
+
+      <!-- Apresenta a finalidade do site. -->
       <p>
         O SKY.VIRTUDES reúne passagens bíblicas sobre virtudes
         cristãs para apoiar a leitura, a reflexão e a prática diária.
@@ -108,9 +150,11 @@
     </section>
   </main>
 
+  <!-- Rodapé com o nome do projeto e uma frase de encerramento. -->
   <footer class="site-footer">
     <p>SKY.VIRTUDES</p>
     <p>Que a fé se transforme em vida.</p>
   </footer>
+
 </body>
 </html>
