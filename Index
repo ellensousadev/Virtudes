@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Conheça as virtudes cristãs e encontre inspiração para vivê-las no dia a dia."
+  >
+  <title>SKY.VIRTUDES | Página inicial</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SKY.VIRTUDES</a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#virtudes">Virtudes</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-label">Fé • Esperança • Amor</p>
+
+      <h1>Um caminho para cultivar as virtudes</h1>
+
+      <p>
+        Conheça as virtudes cristãs por meio das Escrituras
+        e encontre inspiração para vivê-las todos os dias.
+      </p>
+
+      <a class="button" href="#virtudes">Conheça as virtudes</a>
+    </section>
+
+    <section class="virtues-section" id="virtudes">
+      <div class="section-heading">
+        <p class="section-label">Caminhe conosco</p>
+        <h2>Conheça as virtudes</h2>
+        <p>
+          Escolha uma virtude para conhecer passagens bíblicas
+          organizadas por temas.
+        </p>
+      </div>
+
+      <div class="virtues-grid">
+        <a class="virtue-card" href="fe.html">
+          <h3>Fé</h3>
+          <p>Confiança em Deus e em suas promessas.</p>
+        </a>
+
+        <a class="virtue-card" href="amor.html">
+          <h3>Amor</h3>
+          <p>Amar a Deus e ao próximo.</p>
+        </a>
+
+        <a class="virtue-card" href="caridade.html">
+          <h3>Caridade</h3>
+          <p>Amor colocado em prática.</p>
+        </a>
+
+        <a class="virtue-card" href="perdao.html">
+          <h3>Perdão</h3>
+          <p>Perdoar como somos chamados a perdoar.</p>
+        </a>
+
+        <a class="virtue-card" href="humildade.html">
+          <h3>Humildade</h3>
+          <p>Viver com simplicidade e verdade.</p>
+        </a>
+
+        <a class="virtue-card" href="obediencia.html">
+          <h3>Obediência</h3>
+          <p>Responder com fidelidade à vontade de Deus.</p>
+        </a>
+
+        <a class="virtue-card" href="arrependimento.html">
+          <h3>Arrependimento</h3>
+          <p>Reconhecer os erros e voltar para Deus.</p>
+        </a>
+
+        <a class="virtue-card" href="misericordia.html">
+          <h3>Misericórdia</h3>
+          <p>Agir com compaixão e bondade.</p>
+        </a>
+
+        <a class="virtue-card" href="oracao.html">
+          <h3>Oração</h3>
+          <p>Estar em diálogo com Deus.</p>
+        </a>
+
+        <a class="virtue-card" href="perseveranca.html">
+          <h3>Perseverança</h3>
+          <p>Continuar firme na caminhada da fé.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <p class="section-label">Sobre o projeto</p>
+      <h2>Uma jornada de fé e aprendizado</h2>
+      <p>
+        O SKY.VIRTUDES reúne passagens bíblicas sobre virtudes
+        cristãs para apoiar a leitura, a reflexão e a prática diária.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>SKY.VIRTUDES</p>
+    <p>Que a fé se transforme em vida.</p>
+  </footer>
+</body>
+</html>
